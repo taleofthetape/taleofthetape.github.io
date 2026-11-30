@@ -1,27 +1,27 @@
 {
     "daily_fighter": {
-        "Name": "Jamall Emmers",
-        "Profile_URL": "https://www.ufc.com/athlete/jamall-emmers",
-        "Picture_URL": "https://ufc.com/images/styles/event_results_athlete_headshot/s3/2026-08/EMMERS_JAMALL_08-22.png?itok=hz2LQJOe",
-        "Record": "23-8-0 (W-L-D)",
-        "SLpM": "5.10",
-        "SApM": "3.92",
-        "TD_Avg": "2.59",
-        "Sub_Avg": "0.32",
-        "Fight_Time": "09:16",
-        "Fight_Time_Seconds": 556,
+        "Name": "Jose Miguel Delgado",
+        "Profile_URL": "https://www.ufc.com/athlete/jose-miguel-delgado",
+        "Picture_URL": "https://ufc.com/images/styles/event_results_athlete_headshot/s3/2026-09/DELGADO_JOSE_MIGUEL_09-12.png?itok=0nDzaO8Y",
+        "Record": "12-2-0 (W-L-D)",
+        "SLpM": "6.07",
+        "SApM": "4.18",
+        "TD_Avg": "1.37",
+        "Sub_Avg": "0.00",
+        "Fight_Time": "09:08",
+        "Fight_Time_Seconds": 548,
         "Division": "Featherweight",
-        "Rank": "13",
-        "Selected_Date": "2026-11-29T14:02:54.842558Z"
+        "Rank": "15",
+        "Selected_Date": "2026-11-30T16:44:24.338135Z"
     },
     "past_fighters": [
-        "Manuel Torres",
         "Kevin Holland",
         "Paulo Costa",
         "Arnold Allen",
         "Mackenzie Dern",
         "Karine Silva",
-        "Ryan Spann"
+        "Ryan Spann",
+        "Jamall Emmers"
     ],
     "fighter_data": {
         "Islam Makhachev": {
@@ -2464,7 +2464,8 @@
             "Fight_Time": "09:08",
             "Fight_Time_Seconds": 548,
             "Division": "Featherweight",
-            "Rank": "15"
+            "Rank": "15",
+            "Selected_Date": "2026-11-30T16:44:24.338135Z"
         },
         "Rafa Garcia": {
             "Name": "Rafa Garcia",
