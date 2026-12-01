@@ -1,27 +1,27 @@
 {
     "daily_fighter": {
-        "Name": "Jose Miguel Delgado",
-        "Profile_URL": "https://www.ufc.com/athlete/jose-miguel-delgado",
-        "Picture_URL": "https://ufc.com/images/styles/event_results_athlete_headshot/s3/2026-09/DELGADO_JOSE_MIGUEL_09-12.png?itok=0nDzaO8Y",
-        "Record": "12-2-0 (W-L-D)",
-        "SLpM": "6.07",
-        "SApM": "4.18",
-        "TD_Avg": "1.37",
+        "Name": "Tallison Teixeira",
+        "Profile_URL": "https://www.ufc.com/athlete/tallison-teixeira",
+        "Picture_URL": "https://ufc.com/images/styles/event_results_athlete_headshot/s3/2025-07/TEIXEIRA_TALLISON_07-12.png?itok=jXpiHLnR",
+        "Record": "8-1-0 (W-L-D)",
+        "SLpM": "12.83",
+        "SApM": "8.98",
+        "TD_Avg": "0.00",
         "Sub_Avg": "0.00",
-        "Fight_Time": "09:08",
-        "Fight_Time_Seconds": 548,
-        "Division": "Featherweight",
+        "Fight_Time": "01:02",
+        "Fight_Time_Seconds": 62,
+        "Division": "Heavyweight",
         "Rank": "15",
-        "Selected_Date": "2026-11-30T16:44:24.338135Z"
+        "Selected_Date": "2026-12-01T23:39:20.400840Z"
     },
     "past_fighters": [
-        "Kevin Holland",
         "Paulo Costa",
         "Arnold Allen",
         "Mackenzie Dern",
         "Karine Silva",
         "Ryan Spann",
-        "Jamall Emmers"
+        "Jamall Emmers",
+        "Jose Miguel Delgado"
     ],
     "fighter_data": {
         "Islam Makhachev": {
@@ -1911,7 +1911,7 @@
             "Fight_Time_Seconds": 62,
             "Division": "Heavyweight",
             "Rank": "15",
-            "Selected_Date": "2026-07-09T08:38:37.992208Z"
+            "Selected_Date": "2026-12-01T23:39:20.400840Z"
         },
         "Payton Talbott": {
             "Name": "Payton Talbott",
