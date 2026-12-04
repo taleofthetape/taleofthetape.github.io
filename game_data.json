@@ -1,27 +1,27 @@
 {
     "daily_fighter": {
-        "Name": "Jean Silva",
-        "Profile_URL": "https://www.ufc.com/index%2Ephp/athlete/jean-silva",
-        "Picture_URL": "https://ufc.com/images/styles/event_results_athlete_headshot/s3/2025-09/SILVA_JEAN_09-13.png?itok=aniZB6gj",
-        "Record": "16-3-0 (W-L-D)",
-        "SLpM": "4.79",
-        "SApM": "4.69",
-        "TD_Avg": "0.50",
-        "Sub_Avg": "0.75",
-        "Fight_Time": "08:34",
-        "Fight_Time_Seconds": 514,
-        "Division": "Featherweight",
-        "Rank": "5",
-        "Selected_Date": "2026-12-03T04:47:15.124994Z"
+        "Name": "Carlos Prates",
+        "Profile_URL": "https://www.ufc.com/index%2Ephp/athlete/carlos-prates",
+        "Picture_URL": "https://ufc.com/images/styles/event_results_athlete_headshot/s3/2025-11/PRATES_CARLOS_11-15.png?itok=9j6oGBNV",
+        "Record": "23-7-0 (W-L-D)",
+        "SLpM": "3.77",
+        "SApM": "4.53",
+        "TD_Avg": "0.21",
+        "Sub_Avg": "0.00",
+        "Fight_Time": "08:48",
+        "Fight_Time_Seconds": 528,
+        "Division": "Welterweight",
+        "Rank": "1",
+        "Selected_Date": "2026-12-04T05:50:14.293841Z"
     },
     "past_fighters": [
-        "Arnold Allen",
         "Mackenzie Dern",
         "Karine Silva",
         "Ryan Spann",
         "Jamall Emmers",
         "Jose Miguel Delgado",
-        "Tallison Teixeira"
+        "Tallison Teixeira",
+        "Jean Silva"
     ],
     "fighter_data": {
         "Islam Makhachev": {
@@ -41,7 +41,7 @@
         },
         "Ilia Topuria": {
             "Name": "Ilia Topuria",
-            "Profile_URL": "https://www.ufc.com/athlete/ilia-topuria",
+            "Profile_URL": "https://www.ufc.com/index%2Ephp/athlete/ilia-topuria",
             "Picture_URL": "https://ufc.com/images/styles/event_results_athlete_headshot/s3/2025-06/TOPURIA_ILIA_BELT_10-26.png?itok=ZD8DFM6O",
             "Record": "17-0-0 (W-L-D)",
             "SLpM": "4.81",
@@ -56,7 +56,7 @@
         },
         "Merab Dvalishvili": {
             "Name": "Merab Dvalishvili",
-            "Profile_URL": "https://www.ufc.com/athlete/merab-dvalishvili",
+            "Profile_URL": "https://www.ufc.com/index%2Ephp/athlete/merab-dvalishvili",
             "Picture_URL": "https://ufc.com/images/styles/event_results_athlete_headshot/s3/2025-10/DVALISHVILI_MERAB_BELT_10-04.png?itok=9s24oWsN",
             "Record": "21-4-0 (W-L-D)",
             "SLpM": "4.33",
@@ -86,7 +86,7 @@
         },
         "Alexandre Pantoja": {
             "Name": "Alexandre Pantoja",
-            "Profile_URL": "https://www.ufc.com/athlete/alexandre-pantoja",
+            "Profile_URL": "https://www.ufc.com/index%2Ephp/athlete/alexandre-pantoja",
             "Picture_URL": "https://ufc.com/images/styles/event_results_athlete_headshot/s3/2025-06/PANTOJA_ALEXANDRE_BELT_06-28.png?itok=qhPySoZJ",
             "Record": "30-5-0 (W-L-D)",
             "SLpM": "4.36",
@@ -116,7 +116,7 @@
         },
         "Alexander Volkanovski": {
             "Name": "Alexander Volkanovski",
-            "Profile_URL": "https://www.ufc.com/athlete/alexander-volkanovski",
+            "Profile_URL": "https://www.ufc.com/index%2Ephp/athlete/alexander-volkanovski",
             "Picture_URL": "https://ufc.com/images/styles/event_results_athlete_headshot/s3/2024-02/VOLKANOVSKI_ALEXANDER_BELT_02-17.png?itok=u2-VOzne",
             "Record": "27-4-0 (W-L-D)",
             "SLpM": "6.18",
@@ -161,7 +161,7 @@
         },
         "Max Holloway": {
             "Name": "Max Holloway",
-            "Profile_URL": "https://www.ufc.com/athlete/max-holloway",
+            "Profile_URL": "https://www.ufc.com/index%2Ephp/athlete/max-holloway",
             "Picture_URL": "https://ufc.com/images/styles/event_results_athlete_headshot/s3/2025-07/HOLLOWAY_MAX_BMF_07-19.png?itok=Z9zVlm7E",
             "Record": "27-8-0 (W-L-D)",
             "SLpM": "7.20",
@@ -176,7 +176,7 @@
         },
         "Jack Della Maddalena": {
             "Name": "Jack Della Maddalena",
-            "Profile_URL": "https://www.ufc.com/athlete/jack-della-maddalena",
+            "Profile_URL": "https://www.ufc.com/index%2Ephp/athlete/jack-della-maddalena",
             "Picture_URL": "https://ufc.com/images/styles/event_results_athlete_headshot/s3/2025-05/DELLA_MADDALENA_JACK_05-10.png?itok=uiP2z2FD",
             "Record": "18-3-0 (W-L-D)",
             "SLpM": "Standing \n      0 (0 %)",
@@ -187,7 +187,7 @@
         },
         "Magomed Ankalaev": {
             "Name": "Magomed Ankalaev",
-            "Profile_URL": "https://www.ufc.com/athlete/magomed-ankalaev",
+            "Profile_URL": "https://www.ufc.com/index%2Ephp/athlete/magomed-ankalaev",
             "Picture_URL": "https://ufc.com/images/styles/event_results_athlete_headshot/s3/2025-03/ANKALAEV_MAGOMED_03-08.png?itok=ojT4l7_3",
             "Record": "21-2-1 (W-L-D)",
             "SLpM": "3.65",
@@ -232,7 +232,7 @@
         },
         "Belal Muhammad": {
             "Name": "Belal Muhammad",
-            "Profile_URL": "https://www.ufc.com/athlete/belal-muhammad",
+            "Profile_URL": "https://www.ufc.com/index%2Ephp/athlete/belal-muhammad",
             "Picture_URL": "https://ufc.com/images/styles/event_results_athlete_headshot/s3/2025-11/MUHAMMAD_BELAL_11-22.png?itok=TbE17sj_",
             "Record": "24-5-0 (W-L-D)",
             "SLpM": "4.43",
@@ -276,7 +276,7 @@
         },
         "Brandon Royval": {
             "Name": "Brandon Royval",
-            "Profile_URL": "https://www.ufc.com/athlete/brandon-royval",
+            "Profile_URL": "https://www.ufc.com/index%2Ephp/athlete/brandon-royval",
             "Picture_URL": "https://ufc.com/images/styles/event_results_athlete_headshot/s3/2025-06/ROYVAL_BRANDON_06-28.png?itok=Kh7CEC_M",
             "Record": "17-8-0 (W-L-D)",
             "SLpM": "5.55",
@@ -305,7 +305,7 @@
         },
         "Tatsuro Taira": {
             "Name": "Tatsuro Taira",
-            "Profile_URL": "https://www.ufc.com/athlete/tatsuro-taira",
+            "Profile_URL": "https://www.ufc.com/index%2Ephp/athlete/tatsuro-taira",
             "Picture_URL": "https://ufc.com/images/styles/event_results_athlete_headshot/s3/2025-07/TAIRA_TATSURO_08-02.png?itok=AKe72cIY",
             "Record": "17-1-0 (W-L-D)",
             "SLpM": "2.87",
@@ -350,7 +350,7 @@
         },
         "Kyoji Horiguchi": {
             "Name": "Kyoji Horiguchi",
-            "Profile_URL": "https://www.ufc.com/athlete/kyoji-horiguchi",
+            "Profile_URL": "https://www.ufc.com/index%2Ephp/athlete/kyoji-horiguchi",
             "Picture_URL": "https://ufc.com/images/styles/event_results_athlete_headshot/s3/2025-11/HORIGUCHI_KYOJI_11-22.png?itok=uRMYwEsp",
             "Record": "35-5-0 (W-L-D)",
             "SLpM": "3.64",
@@ -365,7 +365,7 @@
         },
         "Tim Elliott": {
             "Name": "Tim Elliott",
-            "Profile_URL": "https://www.ufc.com/index%2Ephp/athlete/tim-elliott",
+            "Profile_URL": "https://www.ufc.com/athlete/tim-elliott",
             "Picture_URL": "https://ufc.com/images/styles/event_results_athlete_headshot/s3/2025-08/ELLIOTT_TIM_08-16.png?itok=-obztIkf",
             "Record": "22-13-1 (W-L-D)",
             "SLpM": "3.37",
@@ -498,7 +498,7 @@
         },
         "Petr Yan": {
             "Name": "Petr Yan",
-            "Profile_URL": "https://www.ufc.com/athlete/petr-yan",
+            "Profile_URL": "https://www.ufc.com/index%2Ephp/athlete/petr-yan",
             "Picture_URL": "https://ufc.com/images/styles/event_results_athlete_headshot/s3/2025-07/YAN_PETR_07-26.png?itok=0GxEGc8G",
             "Record": "19-5-0 (W-L-D)",
             "SLpM": "5.12",
@@ -513,7 +513,7 @@
         },
         "Cory Sandhagen": {
             "Name": "Cory Sandhagen",
-            "Profile_URL": "https://www.ufc.com/athlete/cory-sandhagen",
+            "Profile_URL": "https://www.ufc.com/index%2Ephp/athlete/cory-sandhagen",
             "Picture_URL": "https://ufc.com/images/styles/event_results_athlete_headshot/s3/2025-10/SANDHAGEN_CORY_10-04.png?itok=S79YESKx",
             "Record": "18-6-0 (W-L-D)",
             "SLpM": "4.86",
@@ -543,7 +543,7 @@
         },
         "Deiveson Figueiredo": {
             "Name": "Deiveson Figueiredo",
-            "Profile_URL": "https://www.ufc.com/index%2Ephp/athlete/deiveson-figueiredo",
+            "Profile_URL": "https://www.ufc.com/athlete/deiveson-figueiredo",
             "Picture_URL": "https://ufc.com/images/styles/event_results_athlete_headshot/s3/2025-10/FIGUEIREDO_DEIVESON_10-11.png?itok=h6Kj9eCO",
             "Record": "25-5-1 (W-L-D)",
             "SLpM": "2.75",
@@ -588,7 +588,7 @@
         },
         "Mario Bautista": {
             "Name": "Mario Bautista",
-            "Profile_URL": "https://www.ufc.com/athlete/mario-bautista",
+            "Profile_URL": "https://www.ufc.com/index%2Ephp/athlete/mario-bautista",
             "Picture_URL": "https://ufc.com/images/styles/event_results_athlete_headshot/s3/2025-10/BAUTISTA_MARIO_10-25.png?itok=Oolf6Jp3",
             "Record": "16-3-0 (W-L-D)",
             "SLpM": "5.58",
@@ -618,7 +618,7 @@
         },
         "David Martinez": {
             "Name": "David Martinez",
-            "Profile_URL": "https://www.ufc.com/athlete/david-martinez",
+            "Profile_URL": "https://www.ufc.com/index%2Ephp/athlete/david-martinez",
             "Picture_URL": "https://ufc.com/images/styles/event_results_athlete_headshot/s3/2025-09/MARTINEZ_DAVID_09-13.png?itok=2GGMvqOr",
             "Record": "13-1-0 (W-L-D)",
             "SLpM": "4.85",
@@ -678,7 +678,7 @@
         },
         "Marcus McGhee": {
             "Name": "Marcus McGhee",
-            "Profile_URL": "https://www.ufc.com/athlete/marcus-mcghee",
+            "Profile_URL": "https://www.ufc.com/index%2Ephp/athlete/marcus-mcghee",
             "Picture_URL": "https://ufc.com/images/styles/event_results_athlete_headshot/s3/2026-06/MCGHEE_MARCUS_06-06.png?itok=FPAf7ePn",
             "Record": "11-2-0 (W-L-D)",
             "SLpM": "5.44",
@@ -723,7 +723,7 @@
         },
         "Yair Rodriguez": {
             "Name": "Yair Rodriguez",
-            "Profile_URL": "https://www.ufc.com/index%2Ephp/athlete/yair-rodriguez",
+            "Profile_URL": "https://www.ufc.com/athlete/yair-rodriguez",
             "Picture_URL": "https://ufc.com/images/styles/event_results_athlete_headshot/s3/2025-04/RODRIGUEZ_YAIR_04-12.png?itok=dwPkjAj0",
             "Record": "21-5-0 (W-L-D)",
             "SLpM": "4.65",
@@ -752,7 +752,7 @@
         },
         "Aljamain Sterling": {
             "Name": "Aljamain Sterling",
-            "Profile_URL": "https://www.ufc.com/athlete/aljamain-sterling",
+            "Profile_URL": "https://www.ufc.com/index%2Ephp/athlete/aljamain-sterling",
             "Picture_URL": "https://ufc.com/images/styles/event_results_athlete_headshot/s3/2025-08/STERLING_ALJAMAIN_08-23.png?itok=lhWe7zsC",
             "Record": "25-5-0 (W-L-D)",
             "SLpM": "4.45",
@@ -946,7 +946,7 @@
         },
         "Dan Hooker": {
             "Name": "Dan Hooker",
-            "Profile_URL": "https://www.ufc.com/index%2Ephp/athlete/dan-hooker",
+            "Profile_URL": "https://www.ufc.com/athlete/dan-hooker",
             "Picture_URL": "https://ufc.com/images/styles/event_results_athlete_headshot/s3/2025-11/HOOKER_DAN_11-22.png?itok=oukyDOeT",
             "Record": "24-13-0 (W-L-D)",
             "SLpM": "4.89",
@@ -976,7 +976,7 @@
         },
         "Beno\u00eet Saint Denis": {
             "Name": "Beno\u00eet Saint Denis",
-            "Profile_URL": "https://www.ufc.com/athlete/benoit-saint-denis",
+            "Profile_URL": "https://www.ufc.com/index%2Ephp/athlete/benoit-saint-denis",
             "Picture_URL": "https://ufc.com/images/styles/event_results_athlete_headshot/s3/2026-07/SAINT_DENIS_BENOIT_07-11.png?itok=bZ-d0yum",
             "Record": "17-4-0 (W-L-D)",
             "SLpM": "5.58",
@@ -1005,7 +1005,7 @@
         },
         "Renato Moicano": {
             "Name": "Renato Moicano",
-            "Profile_URL": "https://www.ufc.com/athlete/renato-moicano",
+            "Profile_URL": "https://www.ufc.com/index%2Ephp/athlete/renato-moicano",
             "Picture_URL": "https://ufc.com/images/styles/event_results_athlete_headshot/s3/2025-06/MOICANO_RENATO_06-28.png?itok=4PD_3YFD",
             "Record": "20-7-1 (W-L-D)",
             "SLpM": "4.17",
@@ -1049,7 +1049,7 @@
         },
         "Grant Dawson": {
             "Name": "Grant Dawson",
-            "Profile_URL": "https://www.ufc.com/athlete/grant-dawson",
+            "Profile_URL": "https://www.ufc.com/index%2Ephp/athlete/grant-dawson",
             "Picture_URL": "https://ufc.com/images/styles/event_results_athlete_headshot/s3/2025-01/7/DAWSON_GRANT_01-18.png?itok=wI4HcgJe",
             "Record": "23-2-1 (W-L-D)",
             "SLpM": "3.20",
@@ -1124,7 +1124,7 @@
         },
         "Michael Morales": {
             "Name": "Michael Morales",
-            "Profile_URL": "https://www.ufc.com/athlete/michael-morales",
+            "Profile_URL": "https://www.ufc.com/index%2Ephp/athlete/michael-morales",
             "Picture_URL": "https://ufc.com/images/styles/event_results_athlete_headshot/s3/2025-11/MORALES_MICHAEL_11-15.png?itok=14-c1F89",
             "Record": "19-0-0 (W-L-D)",
             "SLpM": "5.68",
@@ -1139,7 +1139,7 @@
         },
         "Carlos Prates": {
             "Name": "Carlos Prates",
-            "Profile_URL": "https://www.ufc.com/athlete/carlos-prates",
+            "Profile_URL": "https://www.ufc.com/index%2Ephp/athlete/carlos-prates",
             "Picture_URL": "https://ufc.com/images/styles/event_results_athlete_headshot/s3/2025-11/PRATES_CARLOS_11-15.png?itok=9j6oGBNV",
             "Record": "23-7-0 (W-L-D)",
             "SLpM": "3.77",
@@ -1150,7 +1150,7 @@
             "Fight_Time_Seconds": 528,
             "Division": "Welterweight",
             "Rank": "1",
-            "Selected_Date": "2026-07-07T08:29:13.836696Z"
+            "Selected_Date": "2026-12-04T05:50:14.293841Z"
         },
         "Sean Brady": {
             "Name": "Sean Brady",
@@ -1169,7 +1169,7 @@
         },
         "Kamaru Usman": {
             "Name": "Kamaru Usman",
-            "Profile_URL": "https://www.ufc.com/athlete/kamaru-usman",
+            "Profile_URL": "https://www.ufc.com/index%2Ephp/athlete/kamaru-usman",
             "Picture_URL": "https://ufc.com/images/styles/event_results_athlete_headshot/s3/2025-06/USMAN_KAMARU_06-14.png?itok=-U8MPpeb",
             "Record": "21-4-0 (W-L-D)",
             "SLpM": "4.16",
@@ -1184,7 +1184,7 @@
         },
         "Leon Edwards": {
             "Name": "Leon Edwards",
-            "Profile_URL": "https://www.ufc.com/athlete/leon-edwards",
+            "Profile_URL": "https://www.ufc.com/index%2Ephp/athlete/leon-edwards",
             "Picture_URL": "https://ufc.com/images/styles/event_results_athlete_headshot/s3/2025-11/EDWARDS_LEON_11-15.png?itok=vnOuYzwH",
             "Record": "22-6-0 (W-L-D)",
             "SLpM": "2.60",
@@ -1199,7 +1199,7 @@
         },
         "Joaquin Buckley": {
             "Name": "Joaquin Buckley",
-            "Profile_URL": "https://www.ufc.com/athlete/joaquin-buckley",
+            "Profile_URL": "https://www.ufc.com/index%2Ephp/athlete/joaquin-buckley",
             "Picture_URL": "https://ufc.com/images/styles/event_results_athlete_headshot/s3/2025-06/BUCKLEY_JOAQUIN_06-14.png?itok=GviJyQRR",
             "Record": "21-7-0 (W-L-D)",
             "SLpM": "3.88",
@@ -1213,7 +1213,7 @@
         },
         "Gabriel Bonfim": {
             "Name": "Gabriel Bonfim",
-            "Profile_URL": "https://www.ufc.com/index%2Ephp/athlete/gabriel-bonfim",
+            "Profile_URL": "https://www.ufc.com/athlete/gabriel-bonfim",
             "Picture_URL": "https://ufc.com/images/styles/event_results_athlete_headshot/s3/2025-11/BONFIM_GABRIEL_11-08.png?itok=RAgNsyE1",
             "Record": "19-1-0 (W-L-D)",
             "SLpM": "4.61",
@@ -1271,7 +1271,7 @@
         },
         "Daniel Rodriguez": {
             "Name": "Daniel Rodriguez",
-            "Profile_URL": "https://www.ufc.com/index%2Ephp/athlete/daniel-rodriguez",
+            "Profile_URL": "https://www.ufc.com/athlete/daniel-rodriguez",
             "Picture_URL": "https://ufc.com/images/styles/event_results_athlete_headshot/s3/2025-07/RODRIGUEZ_DANIEL_07-19.png?itok=OsWgy8_k",
             "Record": "20-5-0 (W-L-D)",
             "SLpM": "7.20",
@@ -1316,7 +1316,7 @@
         },
         "Anthony Hernandez": {
             "Name": "Anthony Hernandez",
-            "Profile_URL": "https://www.ufc.com/athlete/anthony-hernandez",
+            "Profile_URL": "https://www.ufc.com/index%2Ephp/athlete/anthony-hernandez",
             "Picture_URL": "https://ufc.com/images/styles/event_results_athlete_headshot/s3/2025-08/HERNANDEZ_ANTHONY_08-09.png?itok=t4ehO2Q6",
             "Record": "15-2-0 (W-L-D)",
             "SLpM": "4.59",
@@ -1345,7 +1345,7 @@
         },
         "Israel Adesanya": {
             "Name": "Israel Adesanya",
-            "Profile_URL": "https://www.ufc.com/athlete/israel-adesanya",
+            "Profile_URL": "https://www.ufc.com/index%2Ephp/athlete/israel-adesanya",
             "Picture_URL": "https://ufc.com/images/styles/event_results_athlete_headshot/s3/2025-01/ADESANYA_ISRAEL_02-01.png?itok=kqsY39NL",
             "Record": "24-5-0 (W-L-D)",
             "SLpM": "4.02",
@@ -1405,7 +1405,7 @@
         },
         "Jared Cannonier": {
             "Name": "Jared Cannonier",
-            "Profile_URL": "https://www.ufc.com/index%2Ephp/athlete/jared-cannonier",
+            "Profile_URL": "https://www.ufc.com/athlete/jared-cannonier",
             "Picture_URL": "https://ufc.com/images/styles/event_results_athlete_headshot/s3/2025-08/CANNONIER_JARED_08-16.png?itok=dCV1YoFd",
             "Record": "18-9-0 (W-L-D)",
             "SLpM": "4.42",
@@ -1450,7 +1450,7 @@
         },
         "Paulo Costa": {
             "Name": "Paulo Costa",
-            "Profile_URL": "https://www.ufc.com/athlete/paulo-costa",
+            "Profile_URL": "https://www.ufc.com/index%2Ephp/athlete/paulo-costa",
             "Picture_URL": "https://ufc.com/images/styles/event_results_athlete_headshot/s3/2025-07/COSTA_PAULO_07-19.png?itok=A3_cmpza",
             "Record": "15-4-0 (W-L-D)",
             "SLpM": "6.26",
@@ -1480,7 +1480,7 @@
         },
         "Gregory Rodrigues": {
             "Name": "Gregory Rodrigues",
-            "Profile_URL": "https://www.ufc.com/athlete/gregory-rodrigues",
+            "Profile_URL": "https://www.ufc.com/index%2Ephp/athlete/gregory-rodrigues",
             "Picture_URL": "https://ufc.com/images/styles/event_results_athlete_headshot/s3/2025-11/RODRIGUES_GREGORY_11-15.png?itok=jNtCq099",
             "Record": "18-6-0 (W-L-D)",
             "SLpM": "5.60",
@@ -1495,7 +1495,7 @@
         },
         "Ji\u0159\u00ed Proch\u00e1zka": {
             "Name": "Ji\u0159\u00ed Proch\u00e1zka",
-            "Profile_URL": "https://www.ufc.com/athlete/jiri-prochazka",
+            "Profile_URL": "https://www.ufc.com/index%2Ephp/athlete/jiri-prochazka",
             "Picture_URL": "https://ufc.com/images/styles/event_results_athlete_headshot/s3/2026-11/PROCHAZKA_JIRI_11-21.png?itok=dtZBWcKi",
             "Record": "32-7-1 (W-L-D)",
             "SLpM": "5.29",
@@ -1509,7 +1509,7 @@
         },
         "Carlos Ulberg": {
             "Name": "Carlos Ulberg",
-            "Profile_URL": "https://www.ufc.com/athlete/carlos-ulberg",
+            "Profile_URL": "https://www.ufc.com/index%2Ephp/athlete/carlos-ulberg",
             "Picture_URL": "https://ufc.com/images/styles/event_results_athlete_headshot/s3/2025-09/ULBERG_CARLOS_09-27.png?itok=QpZRTsxq",
             "Record": "14-1-0 (W-L-D)",
             "SLpM": "6.54",
@@ -1524,7 +1524,7 @@
         },
         "Khalil Rountree Jr.": {
             "Name": "Khalil Rountree Jr.",
-            "Profile_URL": "https://www.ufc.com/athlete/khalil-rountree-jr",
+            "Profile_URL": "https://www.ufc.com/index%2Ephp/athlete/khalil-rountree-jr",
             "Picture_URL": "https://ufc.com/images/styles/event_results_athlete_headshot/s3/2026-11/PROCHAZKA_JIRI_11-21.png?itok=dtZBWcKi",
             "Record": "15-7-0 (W-L-D)",
             "SLpM": "Sig. Str. Defense is the percentage of significant strikes attempted against a fighter that do not land.\n                                          Takedown defense is the percentage of takedowns attempted against a fighter that do not land.\n                                          Knockdown Avg. is the average number of knockdowns per 15 Minutes window.",
@@ -1562,7 +1562,7 @@
         },
         "Azamat Murzakanov": {
             "Name": "Azamat Murzakanov",
-            "Profile_URL": "https://www.ufc.com/athlete/azamat-murzakanov",
+            "Profile_URL": "https://www.ufc.com/index%2Ephp/athlete/azamat-murzakanov",
             "Picture_URL": "https://ufc.com/images/styles/event_results_athlete_headshot/s3/2025-10/MURZAKANOV_AZAMAT_10-25.png?itok=jtRiCiFI",
             "Record": "16-0-0 (W-L-D)",
             "SLpM": "4.70",
@@ -1634,7 +1634,7 @@
         },
         "Johnny Walker": {
             "Name": "Johnny Walker",
-            "Profile_URL": "https://www.ufc.com/index%2Ephp/athlete/johnny-walker",
+            "Profile_URL": "https://www.ufc.com/athlete/johnny-walker",
             "Picture_URL": "https://ufc.com/images/styles/event_results_athlete_headshot/s3/2025-08/WALKER_JOHNNY_08-23.png?itok=_JtthqvC",
             "Record": "22-9-0 (W-L-D)",
             "SLpM": "4.06",
@@ -1677,7 +1677,7 @@
         },
         "Alonzo Menifield": {
             "Name": "Alonzo Menifield",
-            "Profile_URL": "https://www.ufc.com/athlete/alonzo-menifield",
+            "Profile_URL": "https://www.ufc.com/index%2Ephp/athlete/alonzo-menifield",
             "Picture_URL": "https://ufc.com/images/styles/event_results_athlete_headshot/s3/2025-11/MENIFIELD_ALONZO_11-22.png?itok=zEmDa7eX",
             "Record": "17-6-1 (W-L-D)",
             "SLpM": "3.77",
@@ -1691,7 +1691,7 @@
         },
         "Ciryl Gane": {
             "Name": "Ciryl Gane",
-            "Profile_URL": "https://www.ufc.com/athlete/ciryl-gane",
+            "Profile_URL": "https://www.ufc.com/index%2Ephp/athlete/ciryl-gane",
             "Picture_URL": "https://ufc.com/images/styles/event_results_athlete_headshot/s3/2025-10/GANE_CIRYL_10-25.png?itok=L3b-4RSq",
             "Record": "13-2-0 (W-L-D)",
             "SLpM": "5.29",
@@ -1706,7 +1706,7 @@
         },
         "Alexander Volkov": {
             "Name": "Alexander Volkov",
-            "Profile_URL": "https://www.ufc.com/athlete/alexander-volkov",
+            "Profile_URL": "https://www.ufc.com/index%2Ephp/athlete/alexander-volkov",
             "Picture_URL": "https://ufc.com/images/styles/event_results_athlete_headshot/s3/2025-10/VOLKOV_ALEXANDER_10-25.png?itok=PFhcuxBv",
             "Record": "39-11-0 (W-L-D)",
             "SLpM": "4.78",
@@ -1721,7 +1721,7 @@
         },
         "Sergei Pavlovich": {
             "Name": "Sergei Pavlovich",
-            "Profile_URL": "https://www.ufc.com/athlete/sergei-pavlovich",
+            "Profile_URL": "https://www.ufc.com/index%2Ephp/athlete/sergei-pavlovich",
             "Picture_URL": "https://ufc.com/images/styles/event_results_athlete_headshot/s3/2025-08/PAVLOVICH_SERGEI_08-23.png?itok=uB20GaaY",
             "Record": "20-3-0 (W-L-D)",
             "SLpM": "4.43",
@@ -1781,7 +1781,7 @@
         },
         "Serghei Spivac": {
             "Name": "Serghei Spivac",
-            "Profile_URL": "https://www.ufc.com/athlete/serghei-spivac",
+            "Profile_URL": "https://www.ufc.com/index%2Ephp/athlete/serghei-spivac",
             "Picture_URL": "https://ufc.com/images/styles/event_results_athlete_headshot/s3/2025-06/SPIVAC_SERGHEI_06-07.png?itok=MibG8SoN",
             "Record": "17-6-0 (W-L-D)",
             "SLpM": "3.45",
@@ -1795,7 +1795,7 @@
         },
         "Derrick Lewis": {
             "Name": "Derrick Lewis",
-            "Profile_URL": "https://www.ufc.com/index%2Ephp/athlete/derrick-lewis",
+            "Profile_URL": "https://www.ufc.com/athlete/derrick-lewis",
             "Picture_URL": "https://ufc.com/images/styles/event_results_athlete_headshot/s3/2025-07/LEWIS_DERRICK_07-12.png?itok=N-goL8hH",
             "Record": "29-12-0 (W-L-D)",
             "SLpM": "2.51",
@@ -1885,7 +1885,7 @@
         },
         "Valter Walker": {
             "Name": "Valter Walker",
-            "Profile_URL": "https://www.ufc.com/athlete/valter-walker",
+            "Profile_URL": "https://www.ufc.com/index%2Ephp/athlete/valter-walker",
             "Picture_URL": "https://ufc.com/images/styles/event_results_athlete_headshot/s3/2025-10/WALKER_VALTER_10-25.png?itok=5DLHhYiU",
             "Record": "15-1-0 (W-L-D)",
             "SLpM": "2.00",
@@ -1915,7 +1915,7 @@
         },
         "Payton Talbott": {
             "Name": "Payton Talbott",
-            "Profile_URL": "https://www.ufc.com/athlete/payton-talbott",
+            "Profile_URL": "https://www.ufc.com/index%2Ephp/athlete/payton-talbott",
             "Picture_URL": "https://ufc.com/images/styles/event_results_athlete_headshot/s3/2025-12/TALBOTT_PAYTON_12-06.png?itok=6v5e4YVf",
             "Record": "11-1-0 (W-L-D)",
             "SLpM": "6.62",
@@ -2033,7 +2033,7 @@
         },
         "Rizvan Kuniev": {
             "Name": "Rizvan Kuniev",
-            "Profile_URL": "https://www.ufc.com/athlete/rizvan-kuniev",
+            "Profile_URL": "https://www.ufc.com/index%2Ephp/athlete/rizvan-kuniev",
             "Picture_URL": "https://ufc.com/images/styles/event_results_athlete_headshot/s3/2025-06/KUNIEV_RIZVAN_06-21.png?itok=tDA5gg40",
             "Record": "12-3-1 (W-L-D)",
             "SLpM": "3.94",
@@ -2078,7 +2078,7 @@
         },
         "Uro\u0161 Medi\u0107": {
             "Name": "Uro\u0161 Medi\u0107",
-            "Profile_URL": "https://www.ufc.com/athlete/uros-medic",
+            "Profile_URL": "https://www.ufc.com/index%2Ephp/athlete/uros-medic",
             "Picture_URL": "https://ufc.com/images/styles/event_results_athlete_headshot/s3/2026-02/MEDIC_UROS_02-21.png?itok=ad7sHOsL",
             "Record": "13-3-0 (W-L-D)",
             "SLpM": "5.59",
@@ -2092,7 +2092,7 @@
         },
         "Vitor Petrino": {
             "Name": "Vitor Petrino",
-            "Profile_URL": "https://www.ufc.com/athlete/vitor-petrino",
+            "Profile_URL": "https://www.ufc.com/index%2Ephp/athlete/vitor-petrino",
             "Picture_URL": "https://ufc.com/images/styles/event_results_athlete_headshot/s3/2025-10/PETRINO_VITOR_10-11.png?itok=uSTVKsKO",
             "Record": "13-2-0 (W-L-D)",
             "SLpM": "2.75",
@@ -2107,7 +2107,7 @@
         },
         "Raul Rosas Jr.": {
             "Name": "Raul Rosas Jr.",
-            "Profile_URL": "https://www.ufc.com/athlete/raul-rosas-jr",
+            "Profile_URL": "https://www.ufc.com/index%2Ephp/athlete/raul-rosas-jr",
             "Picture_URL": "https://ufc.com/images/styles/event_results_athlete_headshot/s3/2026-03/ROSAS_JR_RAUL_03-07.png?itok=lLplFAsL",
             "Record": "13-1-0 (W-L-D)",
             "SLpM": "1.34",
@@ -2240,7 +2240,7 @@
         },
         "Raoni Barcelos": {
             "Name": "Raoni Barcelos",
-            "Profile_URL": "https://www.ufc.com/athlete/raoni-barcelos",
+            "Profile_URL": "https://www.ufc.com/index%2Ephp/athlete/raoni-barcelos",
             "Picture_URL": "https://ufc.com/images/styles/event_results_athlete_headshot/s3/2026-04/BARCELOS_RAONI_04-25.png?itok=afx586h5",
             "Record": "22-5-0 (W-L-D)",
             "SLpM": "4.65",
@@ -2281,7 +2281,7 @@
         },
         "Ikram Aliskerov": {
             "Name": "Ikram Aliskerov",
-            "Profile_URL": "https://www.ufc.com/athlete/ikram-aliskerov",
+            "Profile_URL": "https://www.ufc.com/index%2Ephp/athlete/ikram-aliskerov",
             "Picture_URL": "https://ufc.com/images/styles/event_results_athlete_headshot/s3/2025-10/ALISKEROV_IKRAM_10-25.png?itok=MwgCSsvA",
             "Record": "17-2-0 (W-L-D)",
             "SLpM": "6.86",
@@ -2324,7 +2324,7 @@
         },
         "Bo Nickal": {
             "Name": "Bo Nickal",
-            "Profile_URL": "https://www.ufc.com/athlete/bo-nickal",
+            "Profile_URL": "https://www.ufc.com/index%2Ephp/athlete/bo-nickal",
             "Picture_URL": "https://ufc.com/images/styles/event_results_athlete_headshot/s3/2026-06/NICKAL_BO_06-14.png?itok=sc2JlKnj",
             "Record": "9-1-0 (W-L-D)",
             "SLpM": "3.35",
@@ -2483,7 +2483,7 @@
         },
         "Navajo Stirling": {
             "Name": "Navajo Stirling",
-            "Profile_URL": "https://www.ufc.com/athlete/navajo-stirling",
+            "Profile_URL": "https://www.ufc.com/index%2Ephp/athlete/navajo-stirling",
             "Picture_URL": "https://ufc.com/images/styles/event_results_athlete_headshot/s3/2026-06/STIRLING_NAVAJO_06-20.png?itok=zEZnaHTX",
             "Record": "10-0-0 (W-L-D)",
             "SLpM": "6.24",
@@ -2528,7 +2528,7 @@
         },
         "Abus Magomedov": {
             "Name": "Abus Magomedov",
-            "Profile_URL": "https://www.ufc.com/index%2Ephp/athlete/abus-magomedov",
+            "Profile_URL": "https://www.ufc.com/athlete/abus-magomedov",
             "Picture_URL": "https://ufc.com/images/styles/event_results_athlete_headshot/s3/2026-06/MAGOMEDOV_ABUS_06-27.png?itok=L-lbZx1p",
             "Record": "29-7-1 (W-L-D)",
             "SLpM": "3.06",
@@ -2571,7 +2571,7 @@
         },
         "Ramazan Temirov": {
             "Name": "Ramazan Temirov",
-            "Profile_URL": "https://www.ufc.com/index%2Ephp/athlete/ramazan-temirov",
+            "Profile_URL": "https://www.ufc.com/athlete/ramazan-temirov",
             "Picture_URL": "https://ufc.com/images/styles/event_results_athlete_headshot/s3/2026-07/TEMIROV_RAMAZAN_07-25.png?itok=2EEjf3AT",
             "Record": "20-3-0 (W-L-D)",
             "SLpM": "4.73",
@@ -2586,7 +2586,7 @@
         },
         "Muhammad Saidov": {
             "Name": "Muhammad Saidov",
-            "Profile_URL": "https://www.ufc.com/athlete/muhammad-said",
+            "Profile_URL": "https://www.ufc.com/index%2Ephp/athlete/muhammad-said",
             "Picture_URL": "https://ufc.com/images/styles/event_results_athlete_headshot/s3/2026-07/SAIDOV_MUHAMMAD_07-25.png?itok=MsMapGDQ",
             "Record": "10-0-0 (W-L-D)",
             "SLpM": "Sig. Str. Defense is the percentage of significant strikes attempted against a fighter that do not land.\n                                          Takedown defense is the percentage of takedowns attempted against a fighter that do not land.\n                                          Knockdown Avg. is the average number of knockdowns per 15 Minutes window.",
@@ -2672,7 +2672,7 @@
         },
         "Rei Tsuruya": {
             "Name": "Rei Tsuruya",
-            "Profile_URL": "https://www.ufc.com/athlete/rei-tsuruya",
+            "Profile_URL": "https://www.ufc.com/index%2Ephp/athlete/rei-tsuruya",
             "Picture_URL": "https://ufc.com/images/styles/event_results_athlete_headshot/s3/2026-08/TSURUYA_REI_08-29.png?itok=Dd_qmDP3",
             "Record": "12-1-0 (W-L-D)",
             "SLpM": "2.85",
@@ -2696,7 +2696,7 @@
         },
         "Shara Magomedov": {
             "Name": "Shara Magomedov",
-            "Profile_URL": "https://www.ufc.com/index%2Ephp/athlete/shara-magomedov",
+            "Profile_URL": "https://www.ufc.com/athlete/shara-magomedov",
             "Picture_URL": "https://ufc.com/images/styles/event_results_athlete_headshot/s3/2026-06/MAGOMEDOV_SHARA_06-27.png?itok=G0P2Z4ak",
             "Record": "17-1-0 (W-L-D)",
             "SLpM": "5.55",
@@ -2735,7 +2735,7 @@
         },
         "Edmen Shahbazyan": {
             "Name": "Edmen Shahbazyan",
-            "Profile_URL": "https://www.ufc.com/athlete/edmen-shahbazyan",
+            "Profile_URL": "https://www.ufc.com/index%2Ephp/athlete/edmen-shahbazyan",
             "Picture_URL": "https://ufc.com/images/styles/event_results_athlete_headshot/s3/2026-09/SHAHBAZYAN_EDMEN_09-19.png?itok=ON_zU852",
             "Record": "17-6-0 (W-L-D)",
             "SLpM": "4.06",
@@ -2763,7 +2763,7 @@
         },
         "Esteban Ribovics": {
             "Name": "Esteban Ribovics",
-            "Profile_URL": "https://www.ufc.com/athlete/esteban-ribovics",
+            "Profile_URL": "https://www.ufc.com/index%2Ephp/athlete/esteban-ribovics",
             "Picture_URL": "https://ufc.com/images/styles/event_results_athlete_headshot/s3/2026-10/RIBOVICS_ESTEBAN_10-03.png?itok=2uZ1wv49",
             "Record": "17-3-0 (W-L-D)",
             "SLpM": "7.43",
@@ -2791,7 +2791,7 @@
         },
         "Modestas Bukauskas": {
             "Name": "Modestas Bukauskas",
-            "Profile_URL": "https://www.ufc.com/athlete/modestas-bukauskas",
+            "Profile_URL": "https://www.ufc.com/index%2Ephp/athlete/modestas-bukauskas",
             "Picture_URL": "https://ufc.com/images/styles/event_results_athlete_headshot/s3/2026-09/BUKAUSKAS_MODESTAS_09-05.png?itok=woiUxIsm",
             "Record": "21-7-0 (W-L-D)",
             "SLpM": "3.10",
@@ -2805,7 +2805,7 @@
         },
         "Abdul Rakhman Yakhyaev": {
             "Name": "Abdul Rakhman Yakhyaev",
-            "Profile_URL": "https://www.ufc.com/athlete/abdulrakhman-yakhyaev",
+            "Profile_URL": "https://www.ufc.com/index%2Ephp/athlete/abdulrakhman-yakhyaev",
             "Picture_URL": "https://ufc.com/images/styles/event_results_athlete_headshot/s3/2026-06/YAKHYAEV_ABDUL_RAKHMAN_06-27.png?itok=G5VnSANU",
             "Record": "10-0-0 (W-L-D)",
             "SLpM": "8.64",
