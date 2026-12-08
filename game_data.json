@@ -1,27 +1,27 @@
 {
     "daily_fighter": {
-        "Name": "Sean Brady",
-        "Profile_URL": "https://www.ufc.com/athlete/sean-brady",
-        "Picture_URL": "https://ufc.com/images/styles/event_results_athlete_headshot/s3/2025-11/BRADY_SEAN_11-15.png?itok=AC4QCIbp",
-        "Record": "18-2-0 (W-L-D)",
-        "SLpM": "3.96",
-        "SApM": "3.05",
-        "TD_Avg": "3.53",
-        "Sub_Avg": "0.91",
-        "Fight_Time": "13:11",
-        "Fight_Time_Seconds": 791,
-        "Division": "Welterweight",
-        "Rank": "5",
-        "Selected_Date": "2026-12-07T16:48:45.359060Z"
+        "Name": "Imanol Rodriguez",
+        "Profile_URL": "https://www.ufc.com/athlete/imanol-rodriguez",
+        "Picture_URL": "https://ufc.com/images/styles/event_results_athlete_headshot/s3/2026-10/RODRIGUEZ_IMANOL_10-03.png?itok=EMTG6pP3",
+        "Record": "8-0-0 (W-L-D)",
+        "SLpM": "5.71",
+        "SApM": "2.42",
+        "TD_Avg": "1.30",
+        "Sub_Avg": "0.00",
+        "Fight_Time": "05:47",
+        "Fight_Time_Seconds": 347,
+        "Division": "Flyweight",
+        "Rank": "13",
+        "Selected_Date": "2026-12-08T16:29:06.635708Z"
     },
     "past_fighters": [
-        "Jamall Emmers",
         "Jose Miguel Delgado",
         "Tallison Teixeira",
         "Jean Silva",
         "Carlos Prates",
         "Islam Makhachev",
-        "Caio Borralho"
+        "Caio Borralho",
+        "Sean Brady"
     ],
     "fighter_data": {
         "Islam Makhachev": {
@@ -2759,7 +2759,8 @@
             "Fight_Time": "05:47",
             "Fight_Time_Seconds": 347,
             "Division": "Flyweight",
-            "Rank": "13"
+            "Rank": "13",
+            "Selected_Date": "2026-12-08T16:29:06.635708Z"
         },
         "Esteban Ribovics": {
             "Name": "Esteban Ribovics",
