@@ -1,27 +1,27 @@
 {
     "daily_fighter": {
-        "Name": "Imanol Rodriguez",
-        "Profile_URL": "https://www.ufc.com/athlete/imanol-rodriguez",
-        "Picture_URL": "https://ufc.com/images/styles/event_results_athlete_headshot/s3/2026-10/RODRIGUEZ_IMANOL_10-03.png?itok=EMTG6pP3",
-        "Record": "8-0-0 (W-L-D)",
-        "SLpM": "5.71",
-        "SApM": "2.42",
-        "TD_Avg": "1.30",
+        "Name": "Kevin Vallejos",
+        "Profile_URL": "https://www.ufc.com/athlete/kevin-vallejos",
+        "Picture_URL": "https://ufc.com/images/styles/event_results_athlete_headshot/s3/2025-12/VALLEJOS_KEVIN_12-13.png?itok=n0pVKZf2",
+        "Record": "16-1-0 (W-L-D)",
+        "SLpM": "5.78",
+        "SApM": "4.71",
+        "TD_Avg": "0.71",
         "Sub_Avg": "0.00",
-        "Fight_Time": "05:47",
-        "Fight_Time_Seconds": 347,
-        "Division": "Flyweight",
-        "Rank": "13",
-        "Selected_Date": "2026-12-08T16:29:06.635708Z"
+        "Fight_Time": "08:24",
+        "Fight_Time_Seconds": 504,
+        "Division": "Featherweight",
+        "Rank": "3",
+        "Selected_Date": "2026-12-09T18:46:03.624250Z"
     },
     "past_fighters": [
-        "Jose Miguel Delgado",
         "Tallison Teixeira",
         "Jean Silva",
         "Carlos Prates",
         "Islam Makhachev",
         "Caio Borralho",
-        "Sean Brady"
+        "Sean Brady",
+        "Imanol Rodriguez"
     ],
     "fighter_data": {
         "Islam Makhachev": {
@@ -434,7 +434,7 @@
             "Fight_Time": "13:17",
             "Fight_Time_Seconds": 797,
             "Division": "Flyweight",
-            "Rank": "15",
+            "Rank": "14",
             "Selected_Date": "2026-08-10T06:15:24.967222Z"
         },
         "Bruno Silva": {
@@ -1355,7 +1355,7 @@
             "Fight_Time": "17:35",
             "Fight_Time_Seconds": 1055,
             "Division": "Middleweight",
-            "Rank": "11",
+            "Rank": "14",
             "Selected_Date": "2025-12-29T05:36:07.814738Z"
         },
         "Caio Borralho": {
@@ -1955,7 +1955,8 @@
             "Fight_Time": "08:24",
             "Fight_Time_Seconds": 504,
             "Division": "Featherweight",
-            "Rank": "3"
+            "Rank": "3",
+            "Selected_Date": "2026-12-09T18:46:03.624250Z"
         },
         "Manuel Torres": {
             "Name": "Manuel Torres",
@@ -2235,7 +2236,7 @@
             "Fight_Time": "03:14",
             "Fight_Time_Seconds": 194,
             "Division": "Welterweight",
-            "Rank": "14",
+            "Rank": "15",
             "Selected_Date": "2026-10-05T12:10:53.340132Z"
         },
         "Raoni Barcelos": {
@@ -2250,7 +2251,7 @@
             "Fight_Time": "13:09",
             "Fight_Time_Seconds": 789,
             "Division": "Bantamweight",
-            "Rank": "15"
+            "Rank": "14"
         },
         "Quillan Salkilld": {
             "Name": "Quillan Salkilld",
@@ -2538,7 +2539,7 @@
             "Fight_Time": "09:46",
             "Fight_Time_Seconds": 586,
             "Division": "Middleweight",
-            "Rank": "10",
+            "Rank": "11",
             "Selected_Date": "2026-07-26T07:40:36.556602Z"
         },
         "Alessandro Costa": {
@@ -2682,7 +2683,7 @@
             "Fight_Time": "09:07",
             "Fight_Time_Seconds": 547,
             "Division": "Flyweight",
-            "Rank": "14"
+            "Rank": "15"
         },
         "Salahdine Parnasse": {
             "Name": "Salahdine Parnasse",
@@ -2706,7 +2707,7 @@
             "Fight_Time": "13:54",
             "Fight_Time_Seconds": 834,
             "Division": "Middleweight",
-            "Rank": "14"
+            "Rank": "15"
         },
         "Pavel Andrusca": {
             "Name": "Pavel Andrusca",
@@ -2715,8 +2716,8 @@
             "Record": "9-0-0 (W-L-D)",
             "SLpM": "Standing \n      0 (0 %)",
             "Fight_Time_Seconds": 0,
-            "Division": "Featherweight",
-            "Rank": "8"
+            "Division": "Bantamweight",
+            "Rank": "15"
         },
         "Jalin Turner": {
             "Name": "Jalin Turner",
@@ -2788,7 +2789,7 @@
             "Fight_Time": "12:16",
             "Fight_Time_Seconds": 736,
             "Division": "Middleweight",
-            "Rank": "14"
+            "Rank": "10"
         },
         "Modestas Bukauskas": {
             "Name": "Modestas Bukauskas",
@@ -3593,7 +3594,21 @@
             "Fight_Time": "06:17",
             "Fight_Time_Seconds": 377,
             "Division": "Welterweight",
-            "Rank": "15"
+            "Rank": "14"
+        },
+        "Jafel Filho": {
+            "Name": "Jafel Filho",
+            "Profile_URL": "https://www.ufc.com/athlete/jafel-filho",
+            "Picture_URL": "https://ufc.com/images/styles/event_results_athlete_headshot/s3/2026-12/FILHO_JAFEL_12-05.png?itok=rtZ8Eg5t",
+            "Record": "18-5-0 (W-L-D)",
+            "SLpM": "1.79",
+            "SApM": "1.75",
+            "TD_Avg": "2.29",
+            "Sub_Avg": "2.08",
+            "Fight_Time": "09:00",
+            "Fight_Time_Seconds": 540,
+            "Division": "Flyweight",
+            "Rank": "14"
         }
     }
 }
