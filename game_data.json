@@ -1,27 +1,27 @@
 {
     "daily_fighter": {
-        "Name": "Valentina Shevchenko",
-        "Profile_URL": "https://www.ufc.com/athlete/valentina-shevchenko",
-        "Picture_URL": "https://ufc.com/images/styles/event_results_athlete_headshot/s3/2025-11/SHEVCHENKO_VALENTINA_BELT_11-15.png?itok=7pczpRUd",
-        "Record": "26-4-1 (W-L-D)",
-        "SLpM": "3.04",
-        "SApM": "2.00",
-        "TD_Avg": "2.65",
-        "Sub_Avg": "0.29",
-        "Fight_Time": "19:04",
-        "Fight_Time_Seconds": 1144,
-        "Division": "Poids mouche f\u00e9minins",
-        "Rank": "1",
-        "Selected_Date": "2026-12-13T19:49:43.445580Z"
+        "Name": "Patricio Pitbull",
+        "Profile_URL": "https://www.ufc.com/athlete/patricio-freire",
+        "Picture_URL": "https://ufc.com/images/styles/event_results_athlete_headshot/s3/2025-09/PITBULL_PATRICIO_09-06.png?itok=g_9ZcRvc",
+        "Record": "37-8-0 (W-L-D)",
+        "SLpM": "2.68",
+        "SApM": "4.23",
+        "TD_Avg": "1.49",
+        "Sub_Avg": "0.56",
+        "Fight_Time": "16:04",
+        "Fight_Time_Seconds": 964,
+        "Division": "Featherweight",
+        "Rank": "14",
+        "Selected_Date": "2026-12-14T22:14:11.837725Z"
     },
     "past_fighters": [
-        "Caio Borralho",
         "Sean Brady",
         "Imanol Rodriguez",
         "Kevin Vallejos",
         "Paulo Costa",
         "Fatima Kline",
-        "Aaron Pico"
+        "Aaron Pico",
+        "Valentina Shevchenko"
     ],
     "fighter_data": {
         "Islam Makhachev": {
@@ -867,7 +867,7 @@
             "Fight_Time_Seconds": 964,
             "Division": "Featherweight",
             "Rank": "14",
-            "Selected_Date": "2026-05-02T07:03:44.557378Z"
+            "Selected_Date": "2026-12-14T22:14:11.837725Z"
         },
         "Dan Ige": {
             "Name": "Dan Ige",
