@@ -1,27 +1,27 @@
 {
     "daily_fighter": {
-        "Name": "Patricio Pitbull",
-        "Profile_URL": "https://www.ufc.com/athlete/patricio-freire",
-        "Picture_URL": "https://ufc.com/images/styles/event_results_athlete_headshot/s3/2025-09/PITBULL_PATRICIO_09-06.png?itok=g_9ZcRvc",
-        "Record": "37-8-0 (W-L-D)",
-        "SLpM": "2.68",
-        "SApM": "4.23",
-        "TD_Avg": "1.49",
-        "Sub_Avg": "0.56",
-        "Fight_Time": "16:04",
-        "Fight_Time_Seconds": 964,
+        "Name": "David Onama",
+        "Profile_URL": "https://www.ufc.com/athlete/david-onama",
+        "Picture_URL": "https://ufc.com/images/styles/event_results_athlete_headshot/s3/2025-10/ONAMA_DAVID_11-01.png?itok=SIczG7cS",
+        "Record": "14-3-0 (W-L-D)",
+        "SLpM": "5.07",
+        "SApM": "4.89",
+        "TD_Avg": "1.05",
+        "Sub_Avg": "0.45",
+        "Fight_Time": "11:09",
+        "Fight_Time_Seconds": 669,
         "Division": "Featherweight",
         "Rank": "14",
-        "Selected_Date": "2026-12-14T22:14:11.837725Z"
+        "Selected_Date": "2026-12-16T00:59:41.924931Z"
     },
     "past_fighters": [
-        "Sean Brady",
         "Imanol Rodriguez",
         "Kevin Vallejos",
         "Paulo Costa",
         "Fatima Kline",
         "Aaron Pico",
-        "Valentina Shevchenko"
+        "Valentina Shevchenko",
+        "Patricio Pitbull"
     ],
     "fighter_data": {
         "Islam Makhachev": {
@@ -51,7 +51,7 @@
             "Fight_Time": "09:22",
             "Fight_Time_Seconds": 562,
             "Division": "Lightweight",
-            "Rank": "1",
+            "Rank": "2",
             "Selected_Date": "2026-11-13T12:57:14.380289Z"
         },
         "Merab Dvalishvili": {
@@ -111,7 +111,7 @@
             "Fight_Time": "11:04",
             "Fight_Time_Seconds": 664,
             "Division": "Heavyweight",
-            "Rank": "3",
+            "Rank": "2",
             "Selected_Date": "2026-10-28T11:11:42.900354Z"
         },
         "Alexander Volkanovski": {
@@ -212,7 +212,7 @@
             "Fight_Time": "12:16",
             "Fight_Time_Seconds": 736,
             "Division": "Lightweight",
-            "Rank": "2",
+            "Rank": "3",
             "Selected_Date": "2026-09-03T09:35:56.547645Z"
         },
         "Charles Oliveira": {
@@ -227,7 +227,7 @@
             "Fight_Time": "07:30",
             "Fight_Time_Seconds": 450,
             "Division": "Lightweight",
-            "Rank": "3",
+            "Rank": "5",
             "Selected_Date": "2026-05-10T07:29:07.859533Z"
         },
         "Belal Muhammad": {
@@ -271,7 +271,7 @@
             "Fight_Time": "17:08",
             "Fight_Time_Seconds": 1028,
             "Division": "Flyweight",
-            "Rank": "9",
+            "Rank": "8",
             "Selected_Date": "2026-05-30T07:45:02.745706Z"
         },
         "Brandon Royval": {
@@ -345,7 +345,7 @@
             "Fight_Time": "12:58",
             "Fight_Time_Seconds": 778,
             "Division": "Flyweight",
-            "Rank": "8",
+            "Rank": "9",
             "Selected_Date": "2026-08-22T05:33:47.631911Z"
         },
         "Kyoji Horiguchi": {
@@ -717,8 +717,8 @@
             "Sub_Avg": "1.74",
             "Fight_Time": "10:31",
             "Fight_Time_Seconds": 631,
-            "Division": "Featherweight",
-            "Rank": "2",
+            "Division": "Lightweight",
+            "Rank": "1",
             "Selected_Date": "2026-06-17T09:56:38.661045Z"
         },
         "Yair Rodriguez": {
@@ -897,7 +897,7 @@
             "Fight_Time_Seconds": 669,
             "Division": "Featherweight",
             "Rank": "14",
-            "Selected_Date": "2026-11-11T12:34:29.196282Z"
+            "Selected_Date": "2026-12-16T00:59:41.924931Z"
         },
         "Giga Chikadze": {
             "Name": "Giga Chikadze",
@@ -941,7 +941,7 @@
             "Fight_Time": "08:56",
             "Fight_Time_Seconds": 536,
             "Division": "Lightweight",
-            "Rank": "5",
+            "Rank": "6",
             "Selected_Date": "2026-07-31T07:56:25.556686Z"
         },
         "Dan Hooker": {
@@ -971,7 +971,7 @@
             "Fight_Time": "12:09",
             "Fight_Time_Seconds": 729,
             "Division": "Lightweight",
-            "Rank": "9",
+            "Rank": "10",
             "Selected_Date": "2026-11-20T13:55:35.074384Z"
         },
         "Beno\u00eet Saint Denis": {
@@ -986,7 +986,7 @@
             "Fight_Time": "06:41",
             "Fight_Time_Seconds": 401,
             "Division": "Lightweight",
-            "Rank": "8"
+            "Rank": "9"
         },
         "Rafael Fiziev": {
             "Name": "Rafael Fiziev",
@@ -1000,7 +1000,7 @@
             "Fight_Time": "12:17",
             "Fight_Time_Seconds": 737,
             "Division": "Lightweight",
-            "Rank": "13",
+            "Rank": "14",
             "Selected_Date": "2026-03-16T06:22:17.539616Z"
         },
         "Renato Moicano": {
@@ -1015,7 +1015,7 @@
             "Fight_Time": "09:28",
             "Fight_Time_Seconds": 568,
             "Division": "Lightweight",
-            "Rank": "14"
+            "Rank": "15"
         },
         "Michael Chandler": {
             "Name": "Michael Chandler",
@@ -1059,7 +1059,7 @@
             "Fight_Time": "11:21",
             "Fight_Time_Seconds": 681,
             "Division": "Lightweight",
-            "Rank": "11",
+            "Rank": "12",
             "Selected_Date": "2026-09-01T09:54:17.226103Z"
         },
         "Mauricio Ruffy": {
@@ -1074,7 +1074,7 @@
             "Fight_Time": "08:54",
             "Fight_Time_Seconds": 534,
             "Division": "Lightweight",
-            "Rank": "10",
+            "Rank": "11",
             "Selected_Date": "2025-12-20T05:41:25.894860Z"
         },
         "Ignacio Bahamondes": {
@@ -1716,7 +1716,7 @@
             "Fight_Time": "13:03",
             "Fight_Time_Seconds": 783,
             "Division": "Heavyweight",
-            "Rank": "2",
+            "Rank": "3",
             "Selected_Date": "2026-09-05T08:56:01.527478Z"
         },
         "Sergei Pavlovich": {
@@ -2265,7 +2265,7 @@
             "Fight_Time": "06:33",
             "Fight_Time_Seconds": 393,
             "Division": "Lightweight",
-            "Rank": "6",
+            "Rank": "7",
             "Selected_Date": "2026-09-27T10:28:42.061969Z"
         },
         "Brando Peri\u010di\u0107": {
@@ -2321,7 +2321,7 @@
             "Fight_Time": "07:55",
             "Fight_Time_Seconds": 475,
             "Division": "Lightweight",
-            "Rank": "7"
+            "Rank": "8"
         },
         "Bo Nickal": {
             "Name": "Bo Nickal",
@@ -2610,7 +2610,7 @@
             "Fight_Time": "09:34",
             "Fight_Time_Seconds": 574,
             "Division": "Lightweight",
-            "Rank": "12",
+            "Rank": "13",
             "Selected_Date": "2026-10-14T10:01:28.212861Z"
         },
         "Kevin Holland": {
