@@ -1,27 +1,27 @@
 {
     "daily_fighter": {
-        "Name": "David Onama",
-        "Profile_URL": "https://www.ufc.com/athlete/david-onama",
-        "Picture_URL": "https://ufc.com/images/styles/event_results_athlete_headshot/s3/2025-10/ONAMA_DAVID_11-01.png?itok=SIczG7cS",
-        "Record": "14-3-0 (W-L-D)",
-        "SLpM": "5.07",
-        "SApM": "4.89",
-        "TD_Avg": "1.05",
-        "Sub_Avg": "0.45",
-        "Fight_Time": "11:09",
-        "Fight_Time_Seconds": 669,
-        "Division": "Featherweight",
-        "Rank": "14",
-        "Selected_Date": "2026-12-16T00:59:41.924931Z"
+        "Name": "Magomed Ankalaev",
+        "Profile_URL": "https://www.ufc.com/athlete/magomed-ankalaev",
+        "Picture_URL": "https://ufc.com/images/styles/event_results_athlete_headshot/s3/2025-03/ANKALAEV_MAGOMED_03-08.png?itok=ojT4l7_3",
+        "Record": "21-2-1 (W-L-D)",
+        "SLpM": "3.65",
+        "SApM": "2.59",
+        "TD_Avg": "0.79",
+        "Sub_Avg": "0.00",
+        "Fight_Time": "11:49",
+        "Fight_Time_Seconds": 709,
+        "Division": "Light Heavyweight",
+        "Rank": "2",
+        "Selected_Date": "2026-12-16T15:53:32.635385Z"
     },
     "past_fighters": [
-        "Imanol Rodriguez",
         "Kevin Vallejos",
         "Paulo Costa",
         "Fatima Kline",
         "Aaron Pico",
         "Valentina Shevchenko",
-        "Patricio Pitbull"
+        "Patricio Pitbull",
+        "David Onama"
     ],
     "fighter_data": {
         "Islam Makhachev": {
@@ -198,7 +198,7 @@
             "Fight_Time_Seconds": 709,
             "Division": "Light Heavyweight",
             "Rank": "2",
-            "Selected_Date": "2026-04-30T07:32:28.650595Z"
+            "Selected_Date": "2026-12-16T15:53:32.635385Z"
         },
         "Arman Tsarukyan": {
             "Name": "Arman Tsarukyan",
