@@ -1,27 +1,27 @@
 {
     "daily_fighter": {
-        "Name": "Sam Hughes",
-        "Profile_URL": "https://www.ufc.com/athlete/sam-hughes",
-        "Picture_URL": "https://ufc.com/images/styles/event_results_athlete_headshot/s3/2026-03/HUGHES_SAM_03-14.png?itok=nNSKTIEY",
-        "Record": "11-7-0 (W-L-D)",
-        "SLpM": "4.41",
-        "SApM": "4.69",
-        "TD_Avg": "1.12",
-        "Sub_Avg": "0.19",
-        "Fight_Time": "13:24",
-        "Fight_Time_Seconds": 804,
-        "Division": "Poids paille f\u00e9minins",
-        "Rank": "15",
-        "Selected_Date": "2026-12-17T11:32:22.013131Z"
+        "Name": "Alexandre Pantoja",
+        "Profile_URL": "https://www.ufc.com/athlete/alexandre-pantoja",
+        "Picture_URL": "https://ufc.com/images/styles/event_results_athlete_headshot/s3/2025-06/PANTOJA_ALEXANDRE_BELT_06-28.png?itok=qhPySoZJ",
+        "Record": "30-5-0 (W-L-D)",
+        "SLpM": "4.36",
+        "SApM": "3.88",
+        "TD_Avg": "2.80",
+        "Sub_Avg": "0.98",
+        "Fight_Time": "12:37",
+        "Fight_Time_Seconds": 757,
+        "Division": "Flyweight",
+        "Rank": "2",
+        "Selected_Date": "2026-12-18T11:05:05.846385Z"
     },
     "past_fighters": [
-        "Paulo Costa",
         "Fatima Kline",
         "Aaron Pico",
         "Valentina Shevchenko",
         "Patricio Pitbull",
         "David Onama",
-        "Magomed Ankalaev"
+        "Magomed Ankalaev",
+        "Sam Hughes"
     ],
     "fighter_data": {
         "Islam Makhachev": {
@@ -51,7 +51,7 @@
             "Fight_Time": "09:22",
             "Fight_Time_Seconds": 562,
             "Division": "Lightweight",
-            "Rank": "2",
+            "Rank": "1",
             "Selected_Date": "2026-11-13T12:57:14.380289Z"
         },
         "Merab Dvalishvili": {
@@ -97,7 +97,7 @@
             "Fight_Time_Seconds": 757,
             "Division": "Flyweight",
             "Rank": "2",
-            "Selected_Date": "2026-11-15T12:37:11.488662Z"
+            "Selected_Date": "2026-12-18T11:05:05.846385Z"
         },
         "Alex Pereira": {
             "Name": "Alex Pereira",
@@ -171,7 +171,7 @@
             "Fight_Time": "16:23",
             "Fight_Time_Seconds": 983,
             "Division": "Lightweight",
-            "Rank": "4",
+            "Rank": "3",
             "Selected_Date": "2026-07-30T07:38:02.200544Z"
         },
         "Jack Della Maddalena": {
@@ -212,7 +212,7 @@
             "Fight_Time": "12:16",
             "Fight_Time_Seconds": 736,
             "Division": "Lightweight",
-            "Rank": "3",
+            "Rank": "2",
             "Selected_Date": "2026-09-03T09:35:56.547645Z"
         },
         "Charles Oliveira": {
@@ -419,7 +419,7 @@
             "Fight_Time": "12:22",
             "Fight_Time_Seconds": 742,
             "Division": "Flyweight",
-            "Rank": "15",
+            "Rank": "14",
             "Selected_Date": "2026-08-24T05:44:30.459725Z"
         },
         "Charles Johnson": {
@@ -718,7 +718,7 @@
             "Fight_Time": "10:31",
             "Fight_Time_Seconds": 631,
             "Division": "Lightweight",
-            "Rank": "1",
+            "Rank": "4",
             "Selected_Date": "2026-06-17T09:56:38.661045Z"
         },
         "Yair Rodriguez": {
@@ -1805,7 +1805,7 @@
             "Fight_Time": "08:52",
             "Fight_Time_Seconds": 532,
             "Division": "Heavyweight",
-            "Rank": "14",
+            "Rank": "15",
             "Selected_Date": "2026-01-03T05:29:44.234925Z"
         },
         "Ante Delija": {
@@ -1820,7 +1820,7 @@
             "Fight_Time": "03:01",
             "Fight_Time_Seconds": 181,
             "Division": "Heavyweight",
-            "Rank": "11",
+            "Rank": "12",
             "Selected_Date": "2026-05-28T08:49:20.701168Z"
         },
         "Marcin Tybura": {
@@ -2177,7 +2177,7 @@
             "Fight_Time": "15:00",
             "Fight_Time_Seconds": 900,
             "Division": "Heavyweight",
-            "Rank": "13",
+            "Rank": "14",
             "Selected_Date": "2026-06-15T11:19:02.186051Z"
         },
         "Aaron Pico": {
@@ -2693,7 +2693,7 @@
             "SLpM": "Standing \n      0 (0 %)",
             "Fight_Time_Seconds": 0,
             "Division": "Lightweight",
-            "Rank": "9"
+            "Rank": "10"
         },
         "Shara Magomedov": {
             "Name": "Shara Magomedov",
