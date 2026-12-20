@@ -1,27 +1,23 @@
 {
     "daily_fighter": {
-        "Name": "Deiveson Figueiredo",
-        "Profile_URL": "https://www.ufc.com/athlete/deiveson-figueiredo",
-        "Picture_URL": "https://ufc.com/images/styles/event_results_athlete_headshot/s3/2025-10/FIGUEIREDO_DEIVESON_10-11.png?itok=h6Kj9eCO",
-        "Record": "25-5-1 (W-L-D)",
-        "SLpM": "2.75",
-        "SApM": "3.54",
-        "TD_Avg": "1.71",
-        "Sub_Avg": "1.29",
-        "Fight_Time": "12:45",
-        "Fight_Time_Seconds": 765,
-        "Division": "Bantamweight",
-        "Rank": "12",
-        "Selected_Date": "2026-12-19T10:36:05.441696Z"
+        "Name": "Salahdine Parnasse",
+        "Profile_URL": "https://www.ufc.com/athlete/salahdine-parnasse",
+        "Picture_URL": "https://ufc.com/images/styles/event_results_athlete_headshot/s3/2026-09/PARNASSE_SALAHDINE_09-05.png?itok=wmbu6VTi",
+        "Record": "24-2-0 (W-L-D)",
+        "SLpM": "Standing \n      0 (0 %)",
+        "Fight_Time_Seconds": 0,
+        "Division": "Lightweight",
+        "Rank": "10",
+        "Selected_Date": "2026-12-20T10:41:29.191221Z"
     },
     "past_fighters": [
-        "Aaron Pico",
         "Valentina Shevchenko",
         "Patricio Pitbull",
         "David Onama",
         "Magomed Ankalaev",
         "Sam Hughes",
-        "Alexandre Pantoja"
+        "Alexandre Pantoja",
+        "Deiveson Figueiredo"
     ],
     "fighter_data": {
         "Islam Makhachev": {
@@ -2693,7 +2689,8 @@
             "SLpM": "Standing \n      0 (0 %)",
             "Fight_Time_Seconds": 0,
             "Division": "Lightweight",
-            "Rank": "10"
+            "Rank": "10",
+            "Selected_Date": "2026-12-20T10:41:29.191221Z"
         },
         "Shara Magomedov": {
             "Name": "Shara Magomedov",
