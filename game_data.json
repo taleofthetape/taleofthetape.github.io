@@ -1,23 +1,25 @@
 {
     "daily_fighter": {
-        "Name": "Salahdine Parnasse",
-        "Profile_URL": "https://www.ufc.com/athlete/salahdine-parnasse",
-        "Picture_URL": "https://ufc.com/images/styles/event_results_athlete_headshot/s3/2026-09/PARNASSE_SALAHDINE_09-05.png?itok=wmbu6VTi",
-        "Record": "24-2-0 (W-L-D)",
-        "SLpM": "Standing \n      0 (0 %)",
+        "Name": "Bogdan Guskov",
+        "Profile_URL": "https://www.ufc.com/athlete/bogdan-guskov",
+        "Picture_URL": "https://ufc.com/images/styles/event_results_athlete_headshot/s3/2025-12/GUSKOV_BOGDAN_12-06.png?itok=-Tri4jMe",
+        "Record": "18-3-0 (W-L-D)",
+        "SLpM": "Sig. Str. Defense is the percentage of significant strikes attempted against a fighter that do not land.\n                                          Takedown defense is the percentage of takedowns attempted against a fighter that do not land.\n                                          Knockdown Avg. is the average number of knockdowns per 15 Minutes window.",
+        "TD_Avg": "50\n                  %",
+        "Sub_Avg": "50\n                      %",
         "Fight_Time_Seconds": 0,
-        "Division": "Lightweight",
+        "Division": "Light Heavyweight",
         "Rank": "10",
-        "Selected_Date": "2026-12-20T10:41:29.191221Z"
+        "Selected_Date": "2026-12-21T12:49:34.735827Z"
     },
     "past_fighters": [
-        "Valentina Shevchenko",
         "Patricio Pitbull",
         "David Onama",
         "Magomed Ankalaev",
         "Sam Hughes",
         "Alexandre Pantoja",
-        "Deiveson Figueiredo"
+        "Deiveson Figueiredo",
+        "Salahdine Parnasse"
     ],
     "fighter_data": {
         "Islam Makhachev": {
@@ -1626,7 +1628,8 @@
             "Sub_Avg": "50\n                      %",
             "Fight_Time_Seconds": 0,
             "Division": "Light Heavyweight",
-            "Rank": "10"
+            "Rank": "10",
+            "Selected_Date": "2026-12-21T12:49:34.735827Z"
         },
         "Johnny Walker": {
             "Name": "Johnny Walker",
