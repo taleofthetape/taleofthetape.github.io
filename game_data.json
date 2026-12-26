@@ -1,27 +1,27 @@
 {
     "daily_fighter": {
-        "Name": "Renato Moicano",
-        "Profile_URL": "https://www.ufc.com/athlete/renato-moicano",
-        "Picture_URL": "https://ufc.com/images/styles/event_results_athlete_headshot/s3/2025-06/MOICANO_RENATO_06-28.png?itok=4PD_3YFD",
-        "Record": "20-7-1 (W-L-D)",
-        "SLpM": "4.17",
-        "SApM": "3.57",
-        "TD_Avg": "1.67",
-        "Sub_Avg": "0.50",
-        "Fight_Time": "09:28",
-        "Fight_Time_Seconds": 568,
-        "Division": "Lightweight",
-        "Rank": "15",
-        "Selected_Date": "2026-12-25T12:00:50.181680Z"
+        "Name": "Manon Fiorot",
+        "Profile_URL": "https://www.ufc.com/athlete/manon-fiorot",
+        "Picture_URL": "https://ufc.com/images/styles/event_results_athlete_headshot/s3/2026-09/FIOROT_MANON_09-12.png?itok=o9EIGYIq",
+        "Record": "13-3-0 (W-L-D)",
+        "SLpM": "4.61",
+        "SApM": "3.26",
+        "TD_Avg": "1.29",
+        "Sub_Avg": "0.55",
+        "Fight_Time": "12:29",
+        "Fight_Time_Seconds": 749,
+        "Division": "Poids mouche f\u00e9minins",
+        "Rank": "4",
+        "Selected_Date": "2026-12-26T11:32:33.000698Z"
     },
     "past_fighters": [
-        "Sam Hughes",
         "Alexandre Pantoja",
         "Deiveson Figueiredo",
         "Salahdine Parnasse",
         "Bogdan Guskov",
         "Jose Miguel Delgado",
-        "Song Yadong"
+        "Song Yadong",
+        "Renato Moicano"
     ],
     "fighter_data": {
         "Islam Makhachev": {
@@ -2935,7 +2935,8 @@
             "Fight_Time": "12:29",
             "Fight_Time_Seconds": 749,
             "Division": "Poids mouche f\u00e9minins",
-            "Rank": "4"
+            "Rank": "4",
+            "Selected_Date": "2026-12-26T11:32:33.000698Z"
         },
         "Tatiana Suarez": {
             "Name": "Tatiana Suarez",
