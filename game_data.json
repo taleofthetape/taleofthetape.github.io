@@ -1,27 +1,27 @@
 {
     "daily_fighter": {
-        "Name": "Rob Font",
-        "Profile_URL": "https://www.ufc.com/athlete/rob-font",
-        "Picture_URL": "https://ufc.com/images/styles/event_results_athlete_headshot/s3/2025-09/FONT_ROB_09-13.png?itok=0gLZSEIC",
-        "Record": "22-9-0 (W-L-D)",
-        "SLpM": "5.36",
-        "SApM": "3.70",
-        "TD_Avg": "0.74",
-        "Sub_Avg": "0.34",
-        "Fight_Time": "13:09",
-        "Fight_Time_Seconds": 789,
-        "Division": "Bantamweight",
-        "Rank": "13",
-        "Selected_Date": "2026-12-27T11:40:35.600620Z"
+        "Name": "Kyoji Horiguchi",
+        "Profile_URL": "https://www.ufc.com/athlete/kyoji-horiguchi",
+        "Picture_URL": "https://ufc.com/images/styles/event_results_athlete_headshot/s3/2025-11/HORIGUCHI_KYOJI_11-22.png?itok=uRMYwEsp",
+        "Record": "35-5-0 (W-L-D)",
+        "SLpM": "3.64",
+        "SApM": "2.26",
+        "TD_Avg": "1.80",
+        "Sub_Avg": "0.12",
+        "Fight_Time": "13:53",
+        "Fight_Time_Seconds": 833,
+        "Division": "Flyweight",
+        "Rank": "6",
+        "Selected_Date": "2026-12-28T14:01:07.309516Z"
     },
     "past_fighters": [
-        "Deiveson Figueiredo",
         "Salahdine Parnasse",
         "Bogdan Guskov",
         "Jose Miguel Delgado",
         "Song Yadong",
         "Renato Moicano",
-        "Manon Fiorot"
+        "Manon Fiorot",
+        "Rob Font"
     ],
     "fighter_data": {
         "Islam Makhachev": {
@@ -361,7 +361,7 @@
             "Fight_Time_Seconds": 833,
             "Division": "Flyweight",
             "Rank": "6",
-            "Selected_Date": "2026-08-02T07:35:54.259350Z"
+            "Selected_Date": "2026-12-28T14:01:07.309516Z"
         },
         "Tim Elliott": {
             "Name": "Tim Elliott",
