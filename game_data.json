@@ -1,27 +1,27 @@
 {
     "daily_fighter": {
-        "Name": "Tatsuro Taira",
-        "Profile_URL": "https://www.ufc.com/index%2Ephp/athlete/tatsuro-taira",
-        "Picture_URL": "https://ufc.com/images/styles/event_results_athlete_headshot/s3/2025-07/TAIRA_TATSURO_08-02.png?itok=AKe72cIY",
-        "Record": "17-1-0 (W-L-D)",
-        "SLpM": "2.87",
-        "SApM": "2.54",
-        "TD_Avg": "3.21",
-        "Sub_Avg": "1.69",
-        "Fight_Time": "11:05",
-        "Fight_Time_Seconds": 665,
-        "Division": "Flyweight",
-        "Rank": "4",
-        "Selected_Date": "2026-12-29T13:25:19.245390Z"
+        "Name": "David Martinez",
+        "Profile_URL": "https://www.ufc.com/index%2Ephp/athlete/david-martinez",
+        "Picture_URL": "https://ufc.com/images/styles/event_results_athlete_headshot/s3/2025-09/MARTINEZ_DAVID_09-13.png?itok=2GGMvqOr",
+        "Record": "13-1-0 (W-L-D)",
+        "SLpM": "4.85",
+        "SApM": "2.95",
+        "TD_Avg": "0.00",
+        "Sub_Avg": "0.00",
+        "Fight_Time": "11:33",
+        "Fight_Time_Seconds": 693,
+        "Division": "Bantamweight",
+        "Rank": "7",
+        "Selected_Date": "2026-12-30T12:40:42.045445Z"
     },
     "past_fighters": [
-        "Bogdan Guskov",
         "Jose Miguel Delgado",
         "Song Yadong",
         "Renato Moicano",
         "Manon Fiorot",
         "Rob Font",
-        "Kyoji Horiguchi"
+        "Kyoji Horiguchi",
+        "Tatsuro Taira"
     ],
     "fighter_data": {
         "Islam Makhachev": {
@@ -629,7 +629,7 @@
             "Fight_Time_Seconds": 693,
             "Division": "Bantamweight",
             "Rank": "7",
-            "Selected_Date": "2026-09-21T10:35:23.507980Z"
+            "Selected_Date": "2026-12-30T12:40:42.045445Z"
         },
         "Rob Font": {
             "Name": "Rob Font",
