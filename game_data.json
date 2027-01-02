@@ -1,27 +1,27 @@
 {
     "daily_fighter": {
-        "Name": "Vinicius Oliveira",
-        "Profile_URL": "https://www.ufc.com/athlete/vinicius-oliveira",
-        "Picture_URL": "https://ufc.com/images/styles/event_results_athlete_headshot/s3/2025-07/OLIVEIRA_VINICIUS_07-19.png?itok=VrW5MdJe",
-        "Record": "23-3-0 (W-L-D)",
-        "SLpM": "5.28",
-        "SApM": "2.89",
-        "TD_Avg": "1.67",
-        "Sub_Avg": "0.24",
-        "Fight_Time": "12:33",
-        "Fight_Time_Seconds": 753,
-        "Division": "Bantamweight",
-        "Rank": "13",
-        "Selected_Date": "2027-01-01T13:29:42.289445Z"
+        "Name": "Alexander Volkov",
+        "Profile_URL": "https://www.ufc.com/athlete/alexander-volkov",
+        "Picture_URL": "https://ufc.com/images/styles/event_results_athlete_headshot/s3/2025-10/VOLKOV_ALEXANDER_10-25.png?itok=PFhcuxBv",
+        "Record": "39-11-0 (W-L-D)",
+        "SLpM": "4.78",
+        "SApM": "2.86",
+        "TD_Avg": "0.57",
+        "Sub_Avg": "0.23",
+        "Fight_Time": "13:03",
+        "Fight_Time_Seconds": 783,
+        "Division": "Heavyweight",
+        "Rank": "3",
+        "Selected_Date": "2027-01-02T12:00:54.659060Z"
     },
     "past_fighters": [
-        "Renato Moicano",
         "Manon Fiorot",
         "Rob Font",
         "Kyoji Horiguchi",
         "Tatsuro Taira",
         "David Martinez",
-        "Joanderson Brito"
+        "Joanderson Brito",
+        "Vinicius Oliveira"
     ],
     "fighter_data": {
         "Islam Makhachev": {
@@ -1719,7 +1719,7 @@
             "Fight_Time_Seconds": 783,
             "Division": "Heavyweight",
             "Rank": "3",
-            "Selected_Date": "2026-09-05T08:56:01.527478Z"
+            "Selected_Date": "2027-01-02T12:00:54.659060Z"
         },
         "Sergei Pavlovich": {
             "Name": "Sergei Pavlovich",
